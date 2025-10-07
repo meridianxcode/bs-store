@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+  <!-- Primary Meta Tags -->
+  <title>Ma Liste de Souhaits | BS Store</title>
+  <meta name="description"
+    content="BS Store — Votre boutique en ligne pour vêtements, chaussures et accessoires tendance. Livraison rapide, qualité garantie, promos exclusives.">
+  <meta name="keywords"
+    content="BS Store, boutique en ligne, mode, vêtements, accessoires, chaussures, e-commerce, shopping">
+  <meta name="author" content="BS Store">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.bsstore.com/">
+  <meta property="og:title" content="BS Store | Boutique de mode en ligne">
+  <meta property="og:description"
+    content="Découvrez les dernières tendances mode sur BS Store. Habillez-vous avec style à prix doux !">
+  <meta property="og:image" content="https://www.bsstore.com/assets/images/preview.jpg">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://www.bsstore.com/">
+  <meta name="twitter:title" content="BS Store | Boutique de mode en ligne">
+  <meta name="twitter:description"
+    content="Mode, style et élégance — tout est sur BS Store. Livraison rapide, promos exclusives.">
+  <meta name="twitter:image" content="https://www.bsstore.com/assets/images/preview.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+
+  <!-- Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS Styles -->
+  <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+  <link rel="stylesheet" href="css/font-awesome.min.css" type="text/css">
+  <link rel="stylesheet" href="css/elegant-icons.css" type="text/css">
+  <link rel="stylesheet" href="css/jquery-ui.min.css" type="text/css">
+  <link rel="stylesheet" href="css/magnific-popup.css" type="text/css">
+  <link rel="stylesheet" href="css/owl.carousel.min.css" type="text/css">
+  <link rel="stylesheet" href="css/slicknav.min.css" type="text/css">
+  <link rel="stylesheet" href="css/style.css" type="text/css">
+
+  <!-- Preconnect pour optimiser les performances -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Manifest (pour PWA ou mobile friendly) -->
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- SEO enhancement -->
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#111827">
+</head>
+
+<body>
+  <!-- Page Preloder -->
+  <div id="preloder">
+    <div class="loader"></div>
+  </div>
+  
+  <!-- Offcanvas Menu Begin -->
+  <div class="offcanvas-menu-overlay"></div>
+  <div class="offcanvas-menu-wrapper">
+    <div class="offcanvas__close">+</div>
+    <ul class="offcanvas__widget">
+      <li><a href="./wishlist.html"><span class="icon_heart_alt"></span>
+          <div class="tip">2</div>
+        </a></li>
+      <li><a href="./shop-cart.html"><span class="icon_bag_alt"></span>
+          <div class="tip">2</div>
+        </a></li>
+    </ul>
+    <div class="offcanvas__logo">
+      <a href="./index.html"><img style="height: 40px;" src="img/logo.png" alt=""></a>
+    </div>
+    <div id="mobile-menu-wrap"></div>
+  </div>
+  <!-- Offcanvas Menu End -->
+  
+  <!-- Header Section Begin -->
+  <header class="header">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-xl-3 col-lg-2">
+          <div class="header__logo">
+            <a href="./index.html"><img style="height: 40px;" src="img/logo.png" alt=""></a>
+          </div>
+        </div>
+        <div class="col-xl-6 col-lg-7">
+          <nav class="header__menu">
+            <ul>
+              <li><a href="./index.html">Accueil</a></li>
+              <!-- <li><a href="#">Femmes</a></li>
+                <li><a href="#">Hommes</a></li> -->
+              <li><a href="./shop.html">Boutique</a></li>
+              <li><a href="./contact.html">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="col-lg-3">
+          <div class="header__right">
+            <ul class="header__right__widget">
+              <li><a href="./wishlist.html"><span class="icon_heart_alt"></span>
+                  <div class="tip">2</div>
+                </a></li>
+              <li><a href="./shop-cart.html"><span class="icon_bag_alt"></span>
+                  <div class="tip">2</div>
+                </a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="canvas__open">
+        <i class="fa fa-bars"></i>
+      </div>
+    </div>
+  </header>
+  <!-- Header Section End -->
+
+  <section class="shop-cart spad">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="shop__cart__table">
+            <table id="wishlist-table">
+              <thead>
+                <tr>
+                  <th>Produit</th>
+                  <th>Prix</th>
+                  <th>Quantité</th>
+                  <th>Total estimé</th>
+                  <th></th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="wishlist-body">
+                <!-- Les produits seront injectés ici -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+  
+      <div class="row mt-4">
+        <div class="col-lg-6">
+          <div class="cart__btn">
+            <a href="shop.html">← Continuer mes achats</a>
+          </div>
+        </div>
+        <div class="col-lg-6 text-end">
+          <div class="cart__btn">
+            <button class="primary-btn" id="add-all-to-cart">Ajouter tous les produits au panier</button>
+          </div>
+        </div>
+      </div>
+  
+      <div class="row mt-4">
+        <div class="col-lg-4 offset-lg-8 text-end">
+          <div class="cart__total__procced">
+            <h6>Total estimé de la wishlist</h6>
+            <ul>
+              <li>Total <span id="wishlist-total">0 FCFA</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+  
+    </div>
+  </section>
+
+  <!-- Footer Section Begin -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+          <div class="footer__copyright__text">
+            <p>
+              &copy;
+              <script>document.write(new Date().getFullYear());</script>
+              <a href="https://www.bsstore.com" class="text-decoration-none fw-semibold" target="_blank">BS Store</a>.
+              Tous droits réservés.
+            </p>
+          </div>
+          <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- Footer Section End -->
+  
+  <div id="custom-alert"></div>
+
+  <!-- Js Plugins -->
+  <script src="js/produits.js"></script>
+  <script src="js/jquery-3.3.1.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery-ui.min.js"></script>
+  <script src="js/mixitup.min.js"></script>
+  <script src="js/jquery.countdown.min.js"></script>
+  <script src="js/jquery.slicknav.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.nicescroll.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/cart.js"></script>
+  
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      let wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+      const tbody = document.getElementById("wishlist-body");
+      const totalEl = document.getElementById("wishlist-total");
+
+      function displayWishlist() {
+        tbody.innerHTML = "";
+        if (wishlist.length === 0) {
+          tbody.innerHTML = `<tr><td colspan="6" style="text-align:center;">Votre liste de souhaits est vide 😢</td></tr>`;
+          totalEl.textContent = "0 FCFA";
+          return;
+        }
+
+        let totalWishlist = 0;
+
+        wishlist.forEach((p, index) => {
+          const price = parseFloat(p.prix);
+          const quantity = p.quantite || 1;
+          const total = price * quantity;
+          totalWishlist += total;
+
+          const row = document.createElement("tr");
+          row.dataset.index = index;
+
+          row.innerHTML = `
+              <td class="cart__product__item">
+                <img src="${p.image}" alt="${p.nom}" style="width:80px; height:80px; object-fit:cover;">
+                <div class="cart__product__item__title">
+                  <h6>${p.nom}</h6>
+                </div>
+              </td>
+              <td class="cart__price">${price.toLocaleString()} FCFA</td>
+              <td class="cart__quantity">
+                <input type="number" min="1" value="${quantity}" class="qty-input">
+              </td>
+              <td class="cart__total">${total.toLocaleString()} FCFA</td>
+              <td>
+                <button class="primary-btn add-to-cart-btn">Ajouter au panier</button>
+              </td>
+              <td>
+                <span class="icon_close remove-wishlist" style="cursor:pointer;">×</span>
+              </td>
+            `;
+          tbody.appendChild(row);
+        });
+
+        totalEl.textContent = totalWishlist.toLocaleString() + " FCFA";
+        localStorage.setItem("wishlist", JSON.stringify(wishlist));
+      }
+
+      displayWishlist();
+
+      // Modifier la quantité
+      tbody.addEventListener("input", (e) => {
+        if (e.target.classList.contains("qty-input")) {
+          const index = e.target.closest("tr").dataset.index;
+          let qty = parseInt(e.target.value);
+          if (qty < 1) qty = 1;
+          wishlist[index].quantite = qty;
+          localStorage.setItem("wishlist", JSON.stringify(wishlist));
+          displayWishlist();
+        }
+      });
+
+      // Supprimer un produit
+      tbody.addEventListener("click", (e) => {
+        if (e.target.classList.contains("remove-wishlist")) {
+          const index = e.target.closest("tr").dataset.index;
+          wishlist.splice(index, 1);
+          localStorage.setItem("wishlist", JSON.stringify(wishlist));
+          displayWishlist();
+        }
+      });
+
+      // Ajouter un produit au panier
+      tbody.addEventListener("click", (e) => {
+        if (e.target.classList.contains("add-to-cart-btn")) {
+          const index = e.target.closest("tr").dataset.index;
+          const product = wishlist[index];
+          if (typeof addToCart === "function") {
+            addToCart({ ...product, quantite: product.quantite || 1 });
+          }
+          wishlist.splice(index, 1); // retirer de la wishlist après ajout
+          localStorage.setItem("wishlist", JSON.stringify(wishlist));
+          displayWishlist();
+        }
+      });
+
+      // Ajouter tous les produits au panier
+      document.getElementById("add-all-to-cart").addEventListener("click", () => {
+        wishlist.forEach(product => {
+          if (typeof addToCart === "function") {
+            addToCart({ ...product, quantite: product.quantite || 1 });
+          }
+        });
+        wishlist = [];
+        localStorage.setItem("wishlist", JSON.stringify(wishlist));
+        displayWishlist();
+      });
+    });
+  </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // --- Récupération depuis localStorage ---
+        const wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
+        const cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+        // --- Sélecteurs des compteurs (header + menu mobile) ---
+        const wishlistTips = document.querySelectorAll(".icon_heart_alt ~ .tip, .icon_heart_alt + div.tip");
+        const cartTips = document.querySelectorAll(".icon_bag_alt ~ .tip, .icon_bag_alt + div.tip");
+
+        // --- Fonction mise à jour Wishlist ---
+        function updateWishlistCount() {
+          wishlistTips.forEach(tip => {
+            tip.textContent = wishlist.length;
+          });
+        }
+
+        // --- Fonction mise à jour Panier (produits distincts) ---
+        function updateCartCount() {
+          const distinctCount = cart.length; // ✅ nombre d’articles distincts
+          cartTips.forEach(tip => {
+            tip.textContent = distinctCount;
+          });
+        }
+
+        // --- Lancer au chargement ---
+        updateWishlistCount();
+        updateCartCount();
+
+        // --- Synchronisation entre onglets ---
+        window.addEventListener("storage", (e) => {
+          if (e.key === "wishlist") {
+            const newWishlist = JSON.parse(e.newValue || "[]");
+            wishlistTips.forEach(tip => (tip.textContent = newWishlist.length));
+          }
+          if (e.key === "cart") {
+            const newCart = JSON.parse(e.newValue || "[]");
+            const distinctCount = newCart.length;
+            cartTips.forEach(tip => (tip.textContent = distinctCount));
+          }
+        });
+      });
+    </script>
+</body>
+
+</html>
